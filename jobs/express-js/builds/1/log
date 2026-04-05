@@ -1,0 +1,47 @@
+Started by user [8mha:////4MMoh2gkQgaVtSD3Ko4WCVnHuAQlN4g10xhaN4qj2JzXAAAAmB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAy+EgYe/dLi1CL9lNSy/IJiAA7L9XvBAAAA[0mSandeep Sharma
+Running as SYSTEM
+Building remotely on [8mha:////4D3wyFw2bEOp01uT58MPOQ1ZHOC7u9oHp2v+k+xKlwoHAAAAnR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAx2oBn6yfm5BaUlqUX6jumpeSW6hvoA1qf//8cAAAA=[0mAgent-1 (agent-1) in workspace /home/ubuntu/agent/workspace/express-js
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/sandeep9526/express-js-example-app.git
+ > git init /home/ubuntu/agent/workspace/express-js # timeout=10
+Fetching upstream changes from https://github.com/sandeep9526/express-js-example-app.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.43.0'
+ > git fetch --tags --force --progress -- https://github.com/sandeep9526/express-js-example-app.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/sandeep9526/express-js-example-app.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/master^{commit} # timeout=10
+Checking out Revision dd39ff71f7ff87afd9fe6e1a048333dfc38ab56b (refs/remotes/origin/master)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f dd39ff71f7ff87afd9fe6e1a048333dfc38ab56b # timeout=10
+Commit message: "chore(deps): update dependency vitest to v4 (#66)"
+First time build. Skipping changelog.
+Installing NodeJS from /var/lib/jenkins/caches/nodejs/LINUX/amd64/20.20.2.tar.gz to /home/ubuntu/agent/tools/jenkins.plugins.nodejs.tools.NodeJSInstallation/node-20 on Agent-1
+[express-js] $ /bin/sh -xe /tmp/jenkins12046916190316262823.sh
++ npm install
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: mikro-orm-express-js-example@0.0.1
+npm error Found: express@5.2.1
+npm error node_modules/express
+npm error   express@"^5.0.0" from the root project
+npm error
+npm error Could not resolve dependency:
+npm error peer express@"^4.0.0" from express-promise-router@4.1.1
+npm error node_modules/express-promise-router
+npm error   express-promise-router@"^4.1.1" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/ubuntu/.npm/_logs/2026-04-01T18_18_41_742Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/ubuntu/.npm/_logs/2026-04-01T18_18_41_742Z-debug-0.log
+Build step 'Execute shell' marked build as failure
+Finished: FAILURE

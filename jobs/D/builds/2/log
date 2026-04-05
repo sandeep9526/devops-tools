@@ -1,0 +1,9 @@
+Started by upstream project "[8mha:////4EDCm2YYbH1gWZ0Cg2716CIoWxqkbjxP/P0GiTghCdPpAAAAkh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLQIwSBnb9rPwkfWd9AEKU9Ae8AAAA[0mC" build number [8mha:////4JhNHj4bccXfgYlxoyqdTFHH5HmAnDszXgvaGiUTIbAWAAAAkx+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLQIwSBg79rPwkfWd9IwD0pbldvQAAAA==[0m2
+originally caused by:
+ Started by user [8mha:////4MMoh2gkQgaVtSD3Ko4WCVnHuAQlN4g10xhaN4qj2JzXAAAAmB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAy+EgYe/dLi1CL9lNSy/IJiAA7L9XvBAAAA[0mSandeep Sharma
+Running as SYSTEM
+Building on the built-in node in workspace /var/lib/jenkins/workspace/D
+[D] $ /bin/sh -xe /tmp/jenkins10436194556803517425.sh
++ echo Hello From D
+Hello From D
+Finished: SUCCESS
